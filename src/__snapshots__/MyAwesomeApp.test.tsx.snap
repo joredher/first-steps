@@ -1,0 +1,107 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`MyAwesomeApp > Should match the snapshot 1`] = `
+<div>
+  <div
+    data-testid="my-awesome-app"
+  >
+    <div>
+      <h1>
+        Eduardo
+      </h1>
+      <p>
+        Hernandez
+      </p>
+    </div>
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+    </p>
+    <button>
+      Change State
+    </button>
+    <ul>
+      <li>
+        Jorge
+      </li>
+      <li>
+        Hernandez
+      </li>
+      <li>
+        Eduardo
+      </li>
+      <li>
+        Hernandez
+      </li>
+    </ul>
+    <form
+      action=""
+    >
+      <input
+        placeholder="Ingrese su nombre"
+        type="text"
+        value="Eduardo"
+      />
+      <input
+        placeholder="Ingrese su apellido"
+        type="text"
+        value="Hernandez"
+      />
+    </form>
+    <p>
+      Activo
+    </p>
+  </div>
+</div>
+`;
+
+exports[`MyAwesomeApp > Should match the snapshot 2`] = `
+<div
+  data-testid="my-awesome-app"
+>
+  <div>
+    <h1>
+      Eduardo
+    </h1>
+    <p>
+      Hernandez
+    </p>
+  </div>
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+  </p>
+  <button>
+    Change State
+  </button>
+  <ul>
+    <li>
+      Jorge
+    </li>
+    <li>
+      Hernandez
+    </li>
+    <li>
+      Eduardo
+    </li>
+    <li>
+      Hernandez
+    </li>
+  </ul>
+  <form
+    action=""
+  >
+    <input
+      placeholder="Ingrese su nombre"
+      type="text"
+      value="Eduardo"
+    />
+    <input
+      placeholder="Ingrese su apellido"
+      type="text"
+      value="Hernandez"
+    />
+  </form>
+  <p>
+    Activo
+  </p>
+</div>
+`;

@@ -20,12 +20,15 @@ export function MyAwesomeApp (props: MyAwesomeAppProps){
     //     isActive = !isActive;
     // };
 
-    return (<>
+    return (
+    <div data-testid="my-awesome-app">
 
         <div>
             <h1>{props.firstName}</h1>
             <p>{props.lastName}</p>
         </div>
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.</p>
 
         <button onClick={changeState}>
             Change State
@@ -42,5 +45,6 @@ export function MyAwesomeApp (props: MyAwesomeAppProps){
             <input type="text" placeholder="Ingrese su apellido" value={props.lastName}/>
         </form>
         <p>{isActive ? 'Activo' : 'Inactivo'}</p>
-    </>)
+    </div>
+    )
 }

@@ -20,8 +20,13 @@ export const ItemCounter = ({ name, quantity = 1 }: Props) => {
   //     console.log('Button clicked');
   // }
 
-  const increment = () => setCount(prev => prev + 1);
+  const increment = () => {
+    console.log('Increment button clicked From Test');
+
+    setCount(prev => prev + 1)
+  };
   const decrement = () => {
+    console.log('Decrement button clicked From Test');
     
     if (count <= 1) return;
     
