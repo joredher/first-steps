@@ -1,20 +1,22 @@
+import { useState } from "react";
 
 interface MyAwesomeAppProps {
     firstName: string;
     lastName: string;
 }
+    
 
-    let isActive: boolean = true;
-
-
-const changeState = () => {
-        isActive = !isActive;
-    };
 
 
 export function MyAwesomeApp (props: MyAwesomeAppProps){
 
     const relatives = ['Jorge', 'Hernandez', 'Eduardo', 'Hernandez']
+
+    const [isActive, setIsActive] = useState(true);
+
+    const changeState = () => {
+        setIsActive(previous => !previous);
+    };
 
     // const changeState = () => {
     //     isActive = !isActive;

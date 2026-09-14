@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import { MyAwesomeApp } from "./MyAwesomeApp";
 
 
@@ -43,4 +43,16 @@ describe('MyAwesomeApp', () => {
 
     })
 
+    
+test('should change the displayed state when clicked', () => {
+    render(<MyAwesomeApp firstName="Eduardo" lastName="Hernandez" />);
+
+    expect(screen.getByText('Activo')).toBeTruthy();
+
+    const button = screen.getByRole('button', { name: /change state/i });
+    fireEvent.click(button);
+
+    expect(screen.getByText('Inactivo')).toBeTruthy();
+    expect(screen.queryByText('Activo')).toBeNull();
+});
 })

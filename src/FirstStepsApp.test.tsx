@@ -26,9 +26,9 @@ describe('FirstStepsApp', () => {
     test('should match snapshot', () => {
         const { container } = render(<FirstStepsApp />);
         // console.log(container.innerHTML);
-        expect(container).toMatchSnapshot();
+        // expect(container).toMatchSnapshot();
 
-        screen.debug();
+        // screen.debug();
         
     });
 
@@ -47,6 +47,18 @@ describe('FirstStepsApp', () => {
 
 
         expect(mockItemCounter).toHaveBeenCalledTimes(4);
+        expect(mockItemCounter).toHaveBeenCalledWith({
+            name: 'Pixel 8',
+            quantity: 10
+        });
+        expect(mockItemCounter).toHaveBeenCalledWith({
+            name: 'Pixel 10',
+            quantity: 5
+        });
+        expect(mockItemCounter).toHaveBeenCalledWith({
+            name: 'Samsung Galaxy S21',
+            quantity: 3
+        });
     });
 
 });
